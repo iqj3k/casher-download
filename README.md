@@ -6,11 +6,9 @@
 
 ## التنزيل
 
-نزّل آخر إصدار من صفحة الإصدارات:
+**[تنزيل كاشير](https://github.com/iqj3k/casher-download/releases/latest/download/Casher-Setup.exe)**
 
-**[تنزيل كاشير](https://github.com/iqj3k/casher-download/releases/latest)**
-
-في الصفحة اضغط على الملف `Casher-Setup-<الإصدار>.exe`.
+يبدأ تنزيل آخر إصدار مباشرة عند الضغط على الرابط.
 
 ## المتطلبات
 
