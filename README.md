@@ -1,22 +1,41 @@
-# كاشير (Casher)
+# Hisba
 
-برنامج نقاط بيع لسطح المكتب يعمل دون إنترنت، وله ثلاثة أوضاع: عام، وإلكترونيات، وملابس.
-
-هذا المستودع مخصص لتنزيل البرنامج فقط.
+كاشير للمحلات يشتغل على الحاسبة بدون انترنت
+بيه ثلاث أنظمة للماركت ومحلات الهواتف ويا الصيانة ومحلات الملابس
 
 ## التنزيل
 
-**[تنزيل كاشير](https://github.com/iqj3k/casher-download/releases/latest/download/Casher-Setup.exe)**
+**[نزل Hisba](https://github.com/iqj3k/hisba-download/releases/latest/download/Hisba-Setup.exe)**
 
-يبدأ تنزيل آخر إصدار مباشرة عند الضغط على الرابط.
+## يشتغل على
 
-## المتطلبات
+- ويندوز 10 أو 11 نسخة 64 بت
+- ما يحتاج انترنت بعد التنصيب
 
-- Windows 10 أو Windows 11، بنواة 64 بت
-- لا يحتاج إنترنت بعد التثبيت
+## التنصيب والتفعيل
 
-## التثبيت والتفعيل
+1. شغل ملف التنصيب. إذا طلعتلك شاشة «Windows protected your PC» اضغط More info وبعدين Run anyway
+2. من تفتحه أول مرة يطلعلك رقم الجهاز. دزه بالواتساب على 07716693597
+3. الصق رمز التفعيل اللي يوصلك واضغط تفعيل
 
-1. شغّل ملف التثبيت. إذا ظهرت رسالة «Windows protected your PC»، اضغط «More info» ثم «Run anyway».
-2. عند التشغيل الأول تظهر شاشة «تفعيل البرنامج». أرسل «رقم الجهاز» إلى البائع.
-3. الصق مفتاح التفعيل الذي يصلك، ثم اضغط «تفعيل».
+---
+
+# Hisba (English)
+
+Point of sale for shops that works on your computer without internet.
+Three shop types: markets, phone shops with repairs, and clothing shops.
+
+## Download
+
+**[Download Hisba](https://github.com/iqj3k/hisba-download/releases/latest/download/Hisba-Setup.exe)**
+
+## Requirements
+
+- Windows 10 or 11 (64-bit)
+- No internet needed after installing
+
+## Install and activate
+
+1. Run the installer. If you see "Windows protected your PC", click More info and then Run anyway.
+2. On first launch the app shows a device code. Send it on WhatsApp to +964 771 669 3597.
+3. Paste the activation key you receive and click Activate.
